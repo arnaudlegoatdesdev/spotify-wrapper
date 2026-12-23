@@ -1,4 +1,4 @@
-`# Spotify Wrapped
+# Spotify Wrapped
 Spotify Wrapped est un petit projet personnel qui utilise les données JSON de votre compte Spotify.
 
 ## Utilisation de l'IAG
@@ -30,4 +30,3 @@ Le but de ce projet ici est de renforcer mes compétences en Python, en conséqu
 - [ ] Calculer le nombre de musiques unique qu'on a écouté
 - [ ] Calculer le nombre de musiques total qu'on a écouté
 - [ ] Calculer le nombre d'artistes unique qu'on a écouté
-`
