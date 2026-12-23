@@ -1,9 +1,10 @@
 from models.artiste import Artiste
 
 class Musique:
-    def __init__(self, titre: str, artiste: Artiste):
+    def __init__(self, titre: str, artiste: Artiste, id_musique: str):
         self.__titre = titre
         self.__artiste = artiste
+        self.__id_musique = id_musique
 
     @property
     def titre(self) -> str:
