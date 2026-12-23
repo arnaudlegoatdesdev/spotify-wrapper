@@ -1,10 +1,10 @@
-# Spotify Wrapped
+`# Spotify Wrapped
 Spotify Wrapped est un petit projet personnel qui utilise les données JSON de votre compte Spotify.
 
 ## Utilisation de l'IAG
 Le but de ce projet ici est de renforcer mes compétences en Python, en conséquence, l'IA n'a pas été utilisée dans le développement de ce programme (ce qui explique sa simplicité et l'existence potentielle de bugs)
 
-## Fonctionnalitées prévu
+## Fonctionnalités prévues
 
 ### F01 Charger les données
 - [ ] Charger les données JSON
@@ -12,14 +12,22 @@ Le but de ce projet ici est de renforcer mes compétences en Python, en conséqu
 
 ### F02 Sélectionner une période
 - [ ] Choisir une année spécifique
-- [ ] Permettre d'analyser l'intégrité des données
+- [ ] Permettre d'analyser l'intégralité des données
 
 ### F03 Consulter le temps d'écoute total
 - [ ] Calculer le temps d'écoute sur la période sélectionnée
 - [ ] Affichage en heure, minutes, secondes
 
-### F04 Consulter le classement des artistes
+### F04 Consulter le classement
 - [ ] Calculer le temps d'écoute totale de chaque artiste
-- [ ] Trier les artiste par le temps d'écoute
+- [ ] Trier l'artiste par le temps d'écoute croissant
 - [ ] Pouvoir consulter le nom et le temps d'écoute de chaque artiste
+- [ ] Calculer le temps d'écoute totale de chaque musique
+- [ ] Trier la musique par le temps d'écoute croissant
+- [ ] Pouvoir consulter le nom et le temps d'écoute de chaque musique
 
+### F05 Statistiques unique
+- [ ] Calculer le nombre de musiques unique qu'on a écouté
+- [ ] Calculer le nombre de musiques total qu'on a écouté
+- [ ] Calculer le nombre d'artistes unique qu'on a écouté
+`
