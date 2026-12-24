@@ -29,6 +29,6 @@ Le but de ce projet ici est de renforcer mes compétences en Python, en conséqu
 - [ ] Pouvoir consulter le nom et le temps d'écoute de chaque musique
 
 ### F05 Statistiques unique
-- [ ] Calculer le nombre de musiques unique qu'on a écouté
-- [ ] Calculer le nombre de musiques total qu'on a écouté
-- [ ] Calculer le nombre d'artistes unique qu'on a écouté
+- [x] Calculer le nombre de musiques unique qu'on a écouté
+- [x] Calculer le nombre de musiques total qu'on a écouté
+- [x] Calculer le nombre d'artistes unique qu'on a écouté
