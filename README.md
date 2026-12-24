@@ -10,8 +10,10 @@ Le but de ce projet ici est de renforcer mes compétences en Python, en conséqu
 - [x] Charger les données JSON
 - [x] Récupérer l'ensemble des écoutes
 
-### F02 Sélectionner une période
-- [x] Choisir une année spécifique
+### F02 Sélectionner une période et plus
+- [x] Filtrer par années
+- [x] Filtrer par titre
+- [x] Filtrer par artiste
 - [x] Permettre d'analyser l'intégralité des données
 
 ### F03 Consulter le temps d'écoute total
