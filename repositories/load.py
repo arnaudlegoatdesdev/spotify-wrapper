@@ -25,8 +25,16 @@ def load_data():
         id_musique = data["spotify_track_uri"]
         titre_musique = data["master_metadata_track_name"]
         date_ecoute = datetime.fromisoformat(data["ts"])
-        temps_ecoute = int(data["ms_played"])
-        is_skipped = data["skipped"]
+        try:
+            temps_ecoute = int(data["ms_played"])
+        except TypeError:
+            print("TypeError: temps d'écoute inconnu")
+            continue
+        try:
+            is_skipped = data["skipped"]
+        except KeyError:
+            print("KeyError: une musique ne possède pas la valeure 'skipped' probablement car c'est une vieille donnée")
+            continue
 
         if nom_artiste not in artistes:
             artistes[nom_artiste] = Artiste(nom_artiste)
