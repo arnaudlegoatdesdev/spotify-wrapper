@@ -15,8 +15,8 @@ Le but de ce projet ici est de renforcer mes compétences en Python, en conséqu
 - [ ] Permettre d'analyser l'intégralité des données
 
 ### F03 Consulter le temps d'écoute total
-- [ ] Calculer le temps d'écoute sur la période sélectionnée
-- [ ] Affichage en heure, minutes, secondes
+- [x] Calculer le temps d'écoute sur la période sélectionnée
+- [x] Affichage en heure, minutes, secondes
 
 ### F04 Consulter le classement
 - [ ] Calculer le temps d'écoute totale de chaque artiste
