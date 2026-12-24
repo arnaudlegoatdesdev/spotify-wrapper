@@ -13,3 +13,7 @@ class Musique:
     @property
     def artiste(self) -> Artiste:
         return self.__artiste
+
+    @property
+    def id_musique(self) -> str:
+        return self.__id_musique

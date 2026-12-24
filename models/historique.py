@@ -42,6 +42,25 @@ class Historique:
                 continue
         return Historique(ecoutes_filtrer)
 
+    @property
+    def nombre_unique_musiques(self) -> int:
+        nombre_unique = []
+        for ecoute in self.__ecoutes:
+            if ecoute.musique.id_musique not in nombre_unique:
+                nombre_unique.append(ecoute.musique.id_musique)
+        return len(nombre_unique)
+
+    @property
+    def nombre_unique_artistes(self) -> int:
+        nombre_unique = []
+        for ecoute in self.__ecoutes:
+            if ecoute.musique.artiste.nom not in nombre_unique:
+                nombre_unique.append(ecoute.musique.artiste.nom)
+        return len(nombre_unique)
+
+    @property
+    def nombre_totale_musique(self) -> int:
+        return len(self.__ecoutes)
 
     uniter_de_temps_possible = Literal["ms", "s", "m", "h", "j"]
     def ecoute_totale(self, uniter_de_temps: uniter_de_temps_possible) -> float:
