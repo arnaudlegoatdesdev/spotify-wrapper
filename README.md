@@ -11,8 +11,8 @@ Le but de ce projet ici est de renforcer mes compétences en Python, en conséqu
 - [x] Récupérer l'ensemble des écoutes
 
 ### F02 Sélectionner une période
-- [ ] Choisir une année spécifique
-- [ ] Permettre d'analyser l'intégralité des données
+- [x] Choisir une année spécifique
+- [x] Permettre d'analyser l'intégralité des données
 
 ### F03 Consulter le temps d'écoute total
 - [x] Calculer le temps d'écoute sur la période sélectionnée
