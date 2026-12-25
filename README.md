@@ -36,15 +36,15 @@ Le but de ce projet ici est de renforcer mes compétences en Python, en conséqu
 ### F06 Personnaliser les classements
 - [x] Choisir le nombre d'artistes à afficher
 - [x] Afficher la position de chaque artiste
-- [ ] Choisir le nombre de musiques à afficher
-- [ ] Afficher la position de chaque musique
-- [ ] Choisir l'unité de temps du classement
+- [x] Choisir le nombre de musiques à afficher
+- [x] Afficher la position de chaque musique
+- [x] Choisir l'unité de temps du classement
 
 ### F07 Statistiques des skips
-- [ ] Calculer le nombre de musiques skippées
-- [ ] Calculer le pourcentage de skips
-- [ ] Consulter les musiques les plus skippées
-- [ ] Consulter les artistes les plus skippés
+- [x] Calculer le nombre de musiques skippées
+- [x] Calculer le pourcentage de skips
+- [x] Consulter les musiques les plus skippées
+- [x] Consulter les artistes les plus skippés
 
 ### F08 Habitudes d'écoute
 - [ ] Déterminer le jour de la semaine où l'utilisateur écoute le plus de musique

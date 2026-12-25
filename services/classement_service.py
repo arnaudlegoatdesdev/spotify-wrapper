@@ -41,17 +41,3 @@ def classement_musique(historique: Historique) -> list[tuple[Musique, int]]:
         dico[ecoute.musique] += ecoute.temps_ecoute
     return sorted(list(dico.items()), key=lambda item: item[1], reverse=True)
 
-Top = Literal[5, 10, 20]
-def classement_affichage_artistes(historique: Historique,top: Top) -> None:
-    classement_des_artistes = classement_artiste(historique)[:top]
-    now = 1
-    if not classement_des_artistes:
-        print(f"Aucune donnée trouvé")
-        return
-
-
-    print(f":\nTop {top} des artistes les plus écouté:\n"
-          f"======================================")
-    for artiste, ms in classement_des_artistes:
-        print(f"{now}: {artiste.nom} avec {convertir_uniter(ms, "m"):.0f} minutes")
-        now += 1
