@@ -62,26 +62,15 @@ class Historique:
     def nombre_totale_musique(self) -> int:
         return len(self.__ecoutes)
 
-    uniter_de_temps_possible = Literal["ms", "s", "m", "h", "j"]
-    def ecoute_totale(self, uniter_de_temps: uniter_de_temps_possible) -> float:
-        if uniter_de_temps not in get_args(self.uniter_de_temps_possible):
-            raise ValueError("Le paramètre n'as pas été respecté")
+    @property
+    def ecoutes(self):
+        return self.__ecoutes
+
+    def ecoute_totale(self) -> float:
 
         temps_totale = float(0)
         for ecoute in self.__ecoutes:
             if isinstance(ecoute.temps_ecoute, int):
                 temps_totale += ecoute.temps_ecoute
 
-        match uniter_de_temps:
-            case "ms":
-                return temps_totale
-            case "s":
-                return temps_totale / 1000
-            case "m":
-                return temps_totale / 1000 / 60
-            case "h":
-                return temps_totale / 1000 / 60 / 60
-            case "j":
-                return temps_totale / 1000 / 60 / 60 / 24
-            case _:
-                pass
+        return temps_totale

@@ -21,14 +21,52 @@ Le but de ce projet ici est de renforcer mes compétences en Python, en conséqu
 - [x] Affichage en heure, minutes, secondes
 
 ### F04 Consulter le classement
-- [ ] Calculer le temps d'écoute totale de chaque artiste
-- [ ] Trier l'artiste par le temps d'écoute croissant
-- [ ] Pouvoir consulter le nom et le temps d'écoute de chaque artiste
-- [ ] Calculer le temps d'écoute totale de chaque musique
-- [ ] Trier la musique par le temps d'écoute croissant
-- [ ] Pouvoir consulter le nom et le temps d'écoute de chaque musique
+- [x] Calculer le temps d'écoute totale de chaque artiste
+- [x] Trier l'artiste par le temps d'écoute croissant
+- [x] Pouvoir consulter le nom et le temps d'écoute de chaque artiste
+- [x] Calculer le temps d'écoute totale de chaque musique
+- [x] Trier la musique par le temps d'écoute croissant
+- [x] Pouvoir consulter le nom et le temps d'écoute de chaque musique
 
 ### F05 Statistiques unique
 - [x] Calculer le nombre de musiques unique qu'on a écouté
 - [x] Calculer le nombre de musiques total qu'on a écouté
 - [x] Calculer le nombre d'artistes unique qu'on a écouté
+
+### F06 Personnaliser les classements
+- [x] Choisir le nombre d'artistes à afficher
+- [x] Afficher la position de chaque artiste
+- [ ] Choisir le nombre de musiques à afficher
+- [ ] Afficher la position de chaque musique
+- [ ] Choisir l'unité de temps du classement
+
+### F07 Statistiques des skips
+- [ ] Calculer le nombre de musiques skippées
+- [ ] Calculer le pourcentage de skips
+- [ ] Consulter les musiques les plus skippées
+- [ ] Consulter les artistes les plus skippés
+
+### F08 Habitudes d'écoute
+- [ ] Déterminer le jour de la semaine où l'utilisateur écoute le plus de musique
+- [ ] Déterminer l'heure d'écoute favorite de l'utilisateur
+- [ ] Déterminer le mois le plus écouté
+- [ ] Calculer le temps d'écoute moyen par jour
+
+### F09 Records personnels
+- [ ] Trouver la journée avec le plus grand temps d'écoute
+- [ ] Trouver la musique écoutée le plus de fois consécutivement
+- [ ] Calculer la plus longue série de jours consécutifs avec au moins une écoute
+
+### F10 Exportation des résultats
+- [ ] Exporter les statistiques en JSON
+- [ ] Exporter les classements en CSV
+- [ ] Générer un rapport récapitulatif en TXT
+
+### F11 Interface graphique
+- [ ] Permettre l'importation des fichiers JSON
+- [ ] Permettre la sélection des filtres
+- [ ] Afficher les statistiques générales
+- [ ] Afficher les classements des artistes et des musiques
+- [ ] Afficher les habitudes d'écoute sous forme de graphiques
+- [ ] Afficher les records personnels
+- [ ] Permettre l'exportation des résultats
