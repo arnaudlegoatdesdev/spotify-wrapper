@@ -1,19 +1,31 @@
 import json
 from datetime import datetime
+from json import JSONDecodeError
+
 from models.artiste import Artiste
 from models.musique import Musique
 from models.ecoutes import Ecoutes
+from pathlib import Path
 
-def load_json(path: str):
-
+def load_json(path: Path):
     try:
         with open(path, "r", encoding="utf-8") as fichier:
             return json.load(fichier)
-    except FileNotFoundError:
-        raise FileNotFoundError
+    except json.JSONDecodeError:
+        raise ValueError(f"Le fichier: {path.name} est corrompu et/ou n'est pas valide")
 
-def load_data():
-    datas_json = load_json("repositories/Streaming_History_Audio_2023-2026_0.json")
+def load_data(path_dossier: str = "repositories/Spotify Extended Streaming History"):
+    folder = Path(path_dossier)
+    datas_json = []
+
+    if not list(folder.glob("*json")):
+        raise FileNotFoundError("Aucun fichier json dans le path")
+
+    for fichier in folder.glob("Streaming_History_Audio_*.json"):
+            datas_json.extend(load_json(fichier))
+
+    if not datas_json:
+        raise FileNotFoundError("Aucune données trouvé")
 
     artistes = {}
     musiques = {}
@@ -25,6 +37,10 @@ def load_data():
         id_musique = data["spotify_track_uri"]
         titre_musique = data["master_metadata_track_name"]
         date_ecoute = datetime.fromisoformat(data["ts"])
+
+        if not id_musique:
+            continue
+
         try:
             temps_ecoute = int(data["ms_played"])
         except TypeError:

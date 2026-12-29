@@ -7,8 +7,14 @@ Le but de ce projet ici est de renforcer mes compétences en Python, en conséqu
 ## Fonctionnalités prévues
 
 ### F01 Charger les données
-- [x] Charger les données JSON
-- [x] Récupérer l'ensemble des écoutes
+- [x] Charger un fichier JSON
+- [x] Récupérer l'ensemble des écoutes d'un fichier
+- [x] Permettre de renseigner le chemin du dossier Spotify
+- [x] Détecter automatiquement les fichiers JSON audio
+- [x] Charger et réunir les différents historiques
+- [x] Exclure les podcasts des statistiques musicales
+- [x] Gérer les données manquantes
+- [x] Gérer les erreurs de chargement des fichiers
 
 ### F02 Sélectionner une période et plus
 - [x] Filtrer par années

@@ -3,7 +3,6 @@ from models.historique import Historique
 from repositories.load import load_json, load_data
 from services.statistiques import calculer_nbr_skips, calculer_pct_skips, musique_plus_skipped, artiste_plus_skipped
 
-data = load_json("repositories/Streaming_History_Audio_2023-2026_0.json")
 artistes, musiques, ecoutes = load_data()
 historique_total = Historique(ecoutes)
 
