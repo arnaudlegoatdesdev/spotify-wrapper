@@ -51,6 +51,8 @@ Le but de ce projet ici est de renforcer mes compétences en Python, en conséqu
 - [x] Calculer le pourcentage de skips
 - [x] Consulter les musiques les plus skippées
 - [x] Consulter les artistes les plus skippés
+- [x] Afficher top des musiques les plus skippés
+- [x] Afficher top des artistes les plus skippés
 
 ### F08 Habitudes d'écoute
 - [ ] Déterminer le jour de la semaine où l'utilisateur écoute le plus de musique
