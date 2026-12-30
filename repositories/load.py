@@ -36,7 +36,7 @@ def load_data(path_dossier: str = "repositories/Spotify Extended Streaming Histo
         nom_artiste = data["master_metadata_album_artist_name"]
         id_musique = data["spotify_track_uri"]
         titre_musique = data["master_metadata_track_name"]
-        date_ecoute = datetime.fromisoformat(data["ts"])
+        date_ecoute = datetime.fromisoformat(data["ts"]).astimezone()
 
         if not id_musique:
             continue

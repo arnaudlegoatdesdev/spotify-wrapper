@@ -55,10 +55,10 @@ Le but de ce projet ici est de renforcer mes compétences en Python, en conséqu
 - [x] Afficher top des artistes les plus skippés
 
 ### F08 Habitudes d'écoute
-- [ ] Déterminer le jour de la semaine où l'utilisateur écoute le plus de musique
-- [ ] Déterminer l'heure d'écoute favorite de l'utilisateur
-- [ ] Déterminer le mois le plus écouté
-- [ ] Calculer le temps d'écoute moyen par jour
+- [x] Déterminer le jour de la semaine où l'utilisateur écoute le plus de musique
+- [x] Déterminer l'heure d'écoute favorite de l'utilisateur
+- [x] Déterminer le mois le plus écouté
+- [x] Calculer le temps d'écoute moyen par jour
 
 ### F09 Records personnels
 - [ ] Trouver la journée avec le plus grand temps d'écoute
@@ -71,7 +71,7 @@ Le but de ce projet ici est de renforcer mes compétences en Python, en conséqu
 - [ ] Générer un rapport récapitulatif en TXT
 
 ### F11 Interface graphique
-- [ ] Permettre l'importation des fichiers JSON
+- [ ] Permettre l'importation du dossier JSON
 - [ ] Permettre la sélection des filtres
 - [ ] Afficher les statistiques générales
 - [ ] Afficher les classements des artistes et des musiques

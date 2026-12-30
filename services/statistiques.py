@@ -1,5 +1,5 @@
 from typing import Literal, get_args
-
+from datetime import datetime
 from models.artiste import Artiste
 from models.historique import Historique
 from models.musique import Musique
@@ -43,3 +43,56 @@ def artiste_plus_skipped(historique: Historique) -> list[tuple[Artiste, int]]:
             dico[ecoute.musique.artiste] += 1
 
     return sorted(list(dico.items()), key=lambda item: item[1], reverse=True)
+
+def classement_jour_ecoute(historique: Historique) -> list[tuple[int, int]]:
+    dico = {}
+
+    for ecoute in historique.ecoutes:
+        jour = ecoute.date.weekday()
+
+        if jour not in dico:
+            dico[jour] = 0
+
+        dico[jour] += ecoute.temps_ecoute
+
+    return sorted(list(dico.items()), key=lambda index: index[1], reverse=True)
+
+def classement_heure_ecoute(historique: Historique) -> list[tuple[int, int]]:
+    dico = {}
+
+    for ecoute in historique.ecoutes:
+        heure = ecoute.date.hour
+
+        if heure not in dico:
+            dico[heure] = 0
+
+        dico[heure] += ecoute.temps_ecoute
+
+    return sorted(list(dico.items()), key=lambda index: index[1], reverse=True)
+
+def classement_mois_ecoute(historique: Historique) -> list[tuple[int, int]]:
+    dico = {}
+
+    for ecoute in historique.ecoutes:
+        mois = ecoute.date.month
+
+        if mois not in dico:
+            dico[mois] = 0
+
+        dico[mois] += ecoute.temps_ecoute
+
+    return sorted(list(dico.items()), key=lambda index: index[1], reverse=True)
+
+def classement_temps_moyen_ecoute(historique: Historique) -> int:
+    liste = []
+    try:
+        for ecoute in historique.ecoutes:
+            date = ecoute.date.date()
+
+            if date not in liste:
+                liste.append(date)
+
+        return int((historique.ecoute_totale())/len(liste))
+
+    except ValueError:
+        raise ValueError("Erreur: probablement manque de données")
