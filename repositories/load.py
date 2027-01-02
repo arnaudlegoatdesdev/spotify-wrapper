@@ -60,4 +60,4 @@ def load_data(path_dossier: str = "repositories/Spotify Extended Streaming Histo
 
         ecoutes.append(Ecoutes(musiques[id_musique], date_ecoute, temps_ecoute, is_skipped))
 
-    return artistes, musiques, ecoutes
+    return artistes, musiques, sorted(ecoutes, key=lambda index: index.date)

@@ -96,3 +96,38 @@ def classement_temps_moyen_ecoute(historique: Historique) -> int:
 
     except ValueError:
         raise ValueError("Erreur: probablement manque de données")
+
+def plus_grand_jour_ecoute(historique: Historique) -> list[tuple[datetime, int]]:
+    dico = {}
+    try:
+        for ecoute in historique.ecoutes:
+            if ecoute.date.date() not in dico:
+                dico[ecoute.date.date()] = 0
+
+            dico[ecoute.date.date()] += ecoute.temps_ecoute
+
+        return sorted(list(dico.items()), key=lambda index: index[1], reverse=True)
+
+    except ValueError:
+        raise ValueError("Erreur: levé dans la fonction 'plus_grand_jour_ecoute()'")
+
+def classement_musique_consecutives(historique: Historique):
+    dico = {}
+    precedent: Musique | None = None
+    compteur = 0
+
+    for ecoute in historique.ecoutes:
+        if ecoute.musique not in dico:
+            dico[ecoute.musique] = 0
+
+        if precedent == ecoute.musique:
+            compteur += 1
+        else:
+            compteur = 1
+
+        precedent = ecoute.musique
+
+        if compteur > dico[precedent]:
+            dico[precedent] = compteur
+
+    return sorted(list(dico.items()), key=lambda index: index[1], reverse=True)

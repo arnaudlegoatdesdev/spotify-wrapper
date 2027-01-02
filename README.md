@@ -61,8 +61,8 @@ Le but de ce projet ici est de renforcer mes compétences en Python, en conséqu
 - [x] Calculer le temps d'écoute moyen par jour
 
 ### F09 Records personnels
-- [ ] Trouver la journée avec le plus grand temps d'écoute
-- [ ] Trouver la musique écoutée le plus de fois consécutivement
+- [x] Trouver la journée avec le plus grand temps d'écoute
+- [x] Trouver la musique écoutée le plus de fois consécutivement
 - [ ] Calculer la plus longue série de jours consécutifs avec au moins une écoute
 
 ### F10 Exportation des résultats
